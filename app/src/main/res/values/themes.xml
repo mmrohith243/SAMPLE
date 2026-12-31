@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.GalleryMindAI" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/gm_canvas_light</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.GalleryMindAI.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/gm_primary_blue</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.GalleryMindAI</item>
+    </style>
+</resources>

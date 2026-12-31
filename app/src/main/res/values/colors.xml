@@ -1,0 +1,5 @@
+<resources>
+    <color name="gm_primary_blue">#2563EB</color>
+    <color name="gm_canvas_light">#F8FAFC</color>
+    <color name="gm_canvas_dark">#0F172A</color>
+</resources>
